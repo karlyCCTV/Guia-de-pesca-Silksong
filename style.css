@@ -1,26 +1,53 @@
+span {
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+}
+
+body {
+    background-color: #1B2227;
+    color: #ffffff;
+}
+
+.title{
+    font-weight: bold;
+}
+
 .fishes {
+    position: absolute;
+    left: 30px;
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    gap: 50px;
 }
 
 .regionfishes {
+    padding-top: 20px;
     display: flex;
     flex-direction: row;
-    gap: 20px;
+    gap: 30px;
 }
 
 
 .item{
-    border: solid #000000 1px;
-    min-width: 95px;
+    position:relative;
+    min-width: 120px;
+    max-width: 200px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    text-align: center;
 }
 
 .icon {
-    height: 90px;
+    height: 120px;
     width:auto;
 }
 
+/*BAIT COLORS*/
+#plasmifiedsquibble {
+    color: #42A5D1;
+}
+
+#marrowmunda {
+    color: #F89F1C
+}
