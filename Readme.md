@@ -1,1 +1,1 @@
-<h2>Guia de pesca para el dlc "Sea of sorrow" del juego Hollow Knight Silksong</h2>
+<h2>Guia y lista interactiva de pesca para el dlc "Sea of sorrow" del juego Hollow Knight Silksong</h2>
