@@ -43,11 +43,81 @@ body {
     width:auto;
 }
 
+.sidebar {
+    background-color: #000000;
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100%;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.regionlink {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 15px;
+}
+
 /*BAIT COLORS*/
+.multilure {
+    color: #ffffff;
+}
 #Plasmified_Squibble {
     color: #42A5D1;
 }
 
+#Watertokk {
+    color: #42A5D1;
+}
+
+#Plasmella {
+    color: #42A5D1;
+}
+
+#Plasmified_Gel {
+    color: #42A5D1;
+}
+
+#Plasmamor {
+    color: #42A5D1;
+}
+
+#Chask {
+    color: #F89F1C
+}
+
 #Marrowmunda {
+    color: #F89F1C
+}
+
+#Borne {
+    color: #F89F1C
+}
+
+#Chuttle {
+    color: #F89F1C
+}
+
+#Gem_Chuttle {
+    color: #F89F1C
+}
+
+#Lavaslig {
+    color: #F89F1C
+}
+
+#Skurklin {
+    color: #F89F1C
+}
+
+#Smelg {
+    color: #F89F1C
+}
+
+#Shardfin {
     color: #F89F1C
 }
