@@ -8,8 +8,13 @@ body {
     color: #ffffff;
 }
 
+.loc {
+     font-size: 23px;
+}
+
 .title{
     font-weight: bold;
+    font-size: 30px;
 }
 
 .fishes {
